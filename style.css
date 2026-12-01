@@ -349,6 +349,11 @@ p:last-child{margin-bottom:0;}
   object-fit:cover;
   border:0;
 }
+.streamlit-frame{
+  height:min(80vh, 760px);
+  min-height:520px;
+  padding-top:0;
+}
 
 .img-grid{
   display:grid;
