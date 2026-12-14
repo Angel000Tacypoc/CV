@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Luis Guardia — Proyectos personales</title>
-<meta name="description" content="Proyectos de Luis Guardia: blockchain, análisis de trading y procesamiento de voz, video y texto con IA.">
+<meta name="description" content="Proyectos de Luis Guardia: aplicaciones web, herramientas Python, Linux, IA y más.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -38,8 +38,12 @@
           <ul class="sub">
             <li><a href="#voz-ia">voz-ia-streamlit</a></li>
             <li><a href="#panama-railway">panama-railway</a></li>
-            <li><a href="#blockchain">blockchain-py</a></li>
             <li><a href="#trading">trading-analyzer</a></li>
+            <li><a href="#catalogo-linux">catalogo-comandos-linux</a></li>
+            <li><a href="#blockchain">blockchain-py</a></li>
+            <li><a href="#scrapper-python">scrapper-python</a></li>
+            <li><a href="#feltris-cv">feltris-cv</a></li>
+            <li><a href="#finder-fondas">finder-fondas-pty</a></li>
           </ul>
         </li>
       </ul>
@@ -54,6 +58,8 @@
   <main>
     <h1 class="name" style="font-size:2.1rem;">Proyectos personales</h1>
     <div class="role-sub">// ls -la ~/proyectos-personales</div>
+
+    <h2 class="project-group-title">Aplicaciones web <span>// vista previa integrada</span></h2>
 
     <section class="panel" id="voz-ia">
       <div class="panel-bar">
@@ -85,18 +91,6 @@
       </div>
     </section>
 
-    <section class="panel" id="blockchain">
-      <div class="panel-bar">
-        <div class="dots"><span></span><span></span><span></span></div>
-        <span class="filename">blockchain_python.py</span>
-      </div>
-      <div class="panel-body">
-        <div class="section-label">Una blockchain creada en Python puro</div>
-        <p>Implementación de una blockchain desde cero usando Python (Flask).</p>
-        <a class="project-link" href="https://github.com/Angel000Tacypoc/BlockchainPython-Flask-Postman" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
-      </div>
-    </section>
-
     <section class="panel" id="trading">
       <div class="panel-bar">
         <div class="dots"><span></span><span></span><span></span></div>
@@ -109,6 +103,72 @@
           <iframe src="https://analyzerpy.streamlit.app/?embed=true" title="Analizador de datos de trading para BingX" loading="lazy"></iframe>
         </div>
         <a class="project-link" href="https://analyzerpy.streamlit.app/" target="_blank" rel="noopener">Enlace a la pagina web</a>
+      </div>
+    </section>
+
+    <section class="panel" id="catalogo-linux">
+      <div class="panel-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="filename">catalogo-comandos-linux</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label">Catálogo de comandos Linux</div>
+        <p>Una referencia web para consultar comandos útiles de Linux.</p>
+        <div class="media-frame">
+          <iframe src="https://linuxcommands-lg.vercel.app/" title="Catálogo de comandos Linux" loading="lazy"></iframe>
+        </div>
+        <a class="project-link" href="https://linuxcommands-lg.vercel.app/" target="_blank" rel="noopener">Abrir catálogo en vivo</a>
+        <br>
+      </div>
+    </section>
+
+    <h2 class="project-group-title">Proyectos en GitHub <span>// sin vista web integrada</span></h2>
+
+    <section class="panel" id="blockchain">
+      <div class="panel-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="filename">blockchain_python.py</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label">Una blockchain creada en Python puro</div>
+        <p>Implementación de una blockchain desde cero usando Python (Flask).</p>
+        <a class="project-link github-link" href="https://github.com/Angel000Tacypoc/BlockchainPython-Flask-Postman" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+      </div>
+    </section>
+
+    <section class="panel" id="scrapper-python">
+      <div class="panel-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="filename">scrapper-python</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label">Buscador y descargador de recursos web con Python</div>
+        <p>Scraper para explorar elhacker.info, buscar archivos y carpetas por palabras clave y descargar los recursos encontrados.</p>
+        <a class="project-link github-link" href="https://github.com/Angel000Tacypoc/scrapper-python" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+      </div>
+    </section>
+
+    <section class="panel" id="feltris-cv">
+      <div class="panel-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="filename">feltris-cv</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label">Generador de CV adaptado a vacantes con IA</div>
+        <p>Aplicación local que ayuda a crear borradores de currículum enfocados en una oferta laboral.</p>
+        <a class="project-link github-link" href="https://github.com/Angel000Tacypoc/Feltris-CV" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
+      </div>
+    </section>
+
+    <section class="panel" id="finder-fondas">
+      <div class="panel-bar">
+        <div class="dots"><span></span><span></span><span></span></div>
+        <span class="filename">finder-fondas-pty</span>
+      </div>
+      <div class="panel-body">
+        <div class="section-label">Buscador de fondas y restaurantes económicos en Panamá</div>
+        <p>Herramienta para encontrar fondas y restaurantes de bajo costo que no aparecen indexados en Google Maps.</p>
+        <a class="project-link github-link" href="https://github.com/Angel000Tacypoc/Finder-FondasPTY" target="_blank" rel="noopener">Ver repositorio en GitHub</a>
       </div>
     </section>
   </main>

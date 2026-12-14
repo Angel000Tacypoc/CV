@@ -249,6 +249,20 @@ h1.name{
   margin-bottom:40px;
 }
 
+.project-group-title{
+  font-family:var(--mono);
+  font-size:1.15rem;
+  color:var(--cyan);
+  margin:40px 0 18px;
+  padding-bottom:10px;
+  border-bottom:1px solid var(--panel-border);
+}
+.project-group-title span{
+  color:var(--muted);
+  font-size:0.72rem;
+  font-weight:400;
+}
+
 .panel{
   background:var(--panel);
   border:1px solid var(--panel-border);
@@ -416,6 +430,26 @@ p:last-child{margin-bottom:0;}
   gap:6px;
 }
 .project-link::after{content:'↗';}
+.github-link{
+  margin-top:8px;
+  padding:8px 12px;
+  border:1px solid var(--cyan);
+  border-radius:4px;
+  background:rgba(79,217,196,0.08);
+  color:var(--cyan);
+  font-weight:600;
+  transition:background .15s ease, border-color .15s ease, color .15s ease;
+}
+.github-link:hover{
+  background:rgba(245,169,78,0.08);
+  border-color:var(--amber);
+  color:var(--amber);
+  text-decoration:none;
+}
+.github-link:focus-visible{
+  outline:1px solid var(--amber);
+  outline-offset:2px;
+}
 
 footer.site-footer{
   font-family:var(--mono);
