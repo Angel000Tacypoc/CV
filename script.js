@@ -15,7 +15,7 @@ document.querySelectorAll('.boot-line').forEach((el, i) => {
 // ---- Sidebar mini terminal ----
 const TERMINAL_COMMANDS = {
   whoami: 'Luis Angel Guardia Vega',
-  ls: ['InvuPos', 'Cinepolis'],
+  ls: ['InvuPos'],
   skills: 'Python · Linux (CLI / Server) · Docker · Azure · Redes · Ciberseguridad · Web scraping',
 };
 
